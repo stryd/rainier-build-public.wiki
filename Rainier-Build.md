@@ -12,3 +12,9 @@ Github provides actions for automation support.  Rainier uses this infrastructur
 For the build ecosystem itself, I'm setting up a project.
 
 [Github Documentation - Project Boards](https://help.github.com/en/github/managing-your-work-on-github/about-project-boards)
+
+# Financial Information
+[Github Documentation - Spending Limits](https://help.github.com/en/github/setting-up-and-managing-billing-and-payments-on-github/about-billing-for-github-actions#about-spending-limits) - Configured to $0 by default.
+
+[Github Documentation - Billing for Actions](https://help.github.com/en/github/setting-up-and-managing-billing-and-payments-on-github/about-billing-for-github-actions)
+
