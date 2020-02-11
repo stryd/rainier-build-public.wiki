@@ -8,13 +8,24 @@ Github provides actions for automation support.  Rainier uses this infrastructur
 
 [Github Documentation - Actions](https://help.github.com/en/actions)
 
+# Manuals
+[Github Documentation - Action Syntax](https://help.github.com/en/actions/reference/workflow-syntax-for-github-actions)
+
+[Docker Documentation - Dockerfile Reference](https://docs.docker.com/engine/reference/builder/)
+
+# Challenges
+* Docker can produce large images.  We're limited to 1GB of storage, 5GB transfer/mo.  This means we need to keep our image size down as low as possible.
+
 # Issue management
 For the build ecosystem itself, I'm setting up a project.
 
 [Github Documentation - Project Boards](https://help.github.com/en/github/managing-your-work-on-github/about-project-boards)
 
 # Financial Information
+[Github Documentation - General Billing Info](https://help.github.com/en/github/setting-up-and-managing-billing-and-payments-on-github)
+
 [Github Documentation - Spending Limits](https://help.github.com/en/github/setting-up-and-managing-billing-and-payments-on-github/about-billing-for-github-actions#about-spending-limits) - Configured to $0 by default.
 
 [Github Documentation - Billing for Actions](https://help.github.com/en/github/setting-up-and-managing-billing-and-payments-on-github/about-billing-for-github-actions)
 
+[Github Documentation - Billing for Packages](https://help.github.com/en/github/setting-up-and-managing-billing-and-payments-on-github/about-billing-for-github-packages)
